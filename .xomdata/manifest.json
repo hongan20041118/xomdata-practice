@@ -28,5 +28,7 @@
   "practice/sql/easy/easy-distinct-006/solution.sql": "be5995b55cbe50a2a65a4f6368d0af9cfbc8bd717b96be0458c8a4cb2d48564c",
   "practice/sql/easy/easy-count-001/solution.sql": "993fe954d69ba05d7b0924e04540eef58dbcb46815a3e6ae4eaee37559a9f6f4",
   "practice/sql/easy/easy-avg-001/solution.sql": "8177f173a3720d007cb087e91660accdfe41cfc9e03600312487b3e7fa0dbf18",
-  "practice/sql/medium/medium-join-001/solution.sql": "27472a9fa2ad34652ddf84682216354cc003cbb05e78b18728135daa77a43a47"
+  "practice/sql/medium/medium-join-001/solution.sql": "27472a9fa2ad34652ddf84682216354cc003cbb05e78b18728135daa77a43a47",
+  "practice/sql/medium/medium-leftjoin-031/solution.sql": "b41c4b493d074a65c431710cbbbe45490558ac63662b6ad239a91e6ed08c6baf",
+  "practice/sql/medium/medium-groupby-027/solution.sql": "1942288c682b11bca7c287e5e411d8a5b735cbc9fcf1773248cc4ad294d5194b"
 }
