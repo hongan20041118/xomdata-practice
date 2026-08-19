@@ -4,14 +4,16 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**28** problems solved on [Xom Data](https://xomdata.com/practice).
+**30** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 25 | 2 | 1 | 0 | 28 |
+| SQL | 26 | 3 | 1 | 0 | 30 |
 
 **Recently solved**
 
+- [medium-join-001](https://xomdata.com/practice/medium-join-001) · Medium · 2026-08-19
+- [easy-avg-001](https://xomdata.com/practice/easy-avg-001) · Easy · 2026-08-19
 - [easy-count-001](https://xomdata.com/practice/easy-count-001) · Easy · 2026-08-18
 - [easy-distinct-006](https://xomdata.com/practice/easy-distinct-006) · Easy · 2026-08-18
 - [easy-orderby-001](https://xomdata.com/practice/easy-orderby-001) · Easy · 2026-08-18
@@ -20,10 +22,8 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 - [medium-case-160](https://xomdata.com/practice/medium-case-160) · Medium · 2026-08-18
 - [easy-having-001](https://xomdata.com/practice/easy-having-001) · Easy · 2026-08-18
 - [easy-leftjoin-002](https://xomdata.com/practice/easy-leftjoin-002) · Easy · 2026-08-18
-- [easy-having-002](https://xomdata.com/practice/easy-having-002) · Easy · 2026-08-18
-- [easy-count-002](https://xomdata.com/practice/easy-count-002) · Easy · 2026-08-18
 
-_Synced 28 solutions · last update 2026-08-19_
+_Synced 30 solutions · last update 2026-08-19_
 
 <!-- xomdata:stats:end -->
 
